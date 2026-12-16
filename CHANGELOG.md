@@ -2,6 +2,12 @@
 
 The GNames project follows [Semantic Versioning guidelines].
 
+## [v1.8.2] - 2026-12-16 Wed
+
+- Update modules, including `gnmatcher` v1.3.0, `gnparser` v1.15.3,
+  `pgx` v5.13.0, `echo` v4.16.6 and `golang.org/x/text` v0.45.0.
+- Add `toolchain go1.27.5` to `go.mod`.
+
 ## [v1.8.1] - 2026-11-10 Tue
 
 - Fix: crash on names that `gnparser` cannot parse. Names imported with
@@ -568,6 +574,7 @@ This document follows [changelog guidelines]
 
 <!-- Versions -->
 
+[v1.8.2]: https://github.com/gnames/gnames/compare/v1.8.1...v1.8.2
 [v1.8.1]: https://github.com/gnames/gnames/compare/v1.8.0...v1.8.1
 [v1.8.0]: https://github.com/gnames/gnames/compare/v1.7.1...v1.8.0
 [v1.7.1]: https://github.com/gnames/gnames/compare/v1.7.0...v1.7.1
